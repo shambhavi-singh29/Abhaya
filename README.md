@@ -32,7 +32,7 @@
 
 ### Live Legal Guidance & Real-Time Statute Citation Sync
 <p align="center">
-  <img src="screenshots/3.png" alt="Abhaya workspace showing workplace harassment and stalking guidance alongside live cited Indian statutes" width="100%" />
+  <img src="3.png" alt="Abhaya workspace showing workplace harassment and stalking guidance alongside live cited Indian statutes" width="100%" />
 </p>
 <p align="center">
   <em>Split-panel editorial workspace with pinned emergency helplines (112, 181), Quick Exit, structured legal action steps, and live-synced Indian statutes (POSH Act, IT Act &amp; BNS Section 78).</em>
@@ -45,12 +45,12 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="screenshots/1.png" alt="12-language onboarding flow" width="100%" />
+      <img src="1.png" alt="12-language onboarding flow" width="100%" />
       <br />
       <sub><strong>12-Language Onboarding</strong> — Guided setup tailored by language, region, employment context, and focus area</sub>
     </td>
     <td width="50%" align="center">
-      <img src="screenshots/2.png" alt="Abhaya workspace home with guided starter prompts" width="100%" />
+      <img src="2.png" alt="Abhaya workspace home with guided starter prompts" width="100%" />
       <br />
       <sub><strong>Workspace Home</strong> — Voice input, live language switching, and curated legal starter prompts</sub>
     </td>
@@ -61,7 +61,7 @@
 
 ### Exported Legal Rights & Action Brief (PDFKit)
 <p align="center">
-  <img src="screenshots/4.png" alt="Two-page downloadable Abhaya PDF Action Brief" width="100%" />
+  <img src="4.png" alt="Two-page downloadable Abhaya PDF Action Brief" width="100%" />
 </p>
 <p align="center">
   <em>One-click downloadable Action Brief compiling situation summary, applicable Indian statutes with eligibility, ordered next steps, and verified national toll-free helplines (112, 181, 15100, 1930).</em>
@@ -124,7 +124,6 @@ Abhaya/
 │   │   └── rag.js               # Intent detection & whole-word statute retrieval
 │   ├── .env.example
 │   └── server.js
-├── screenshots/                 # Product previews & exported PDF Action Brief
 └── frontend/
     └── src/
         ├── components/
