@@ -1,0 +1,91 @@
+[
+  {
+    "id": "erss-112",
+    "number": "112",
+    "name": "National Emergency (Police, Fire, Ambulance)",
+    "shortLabel": "Emergency",
+    "availability": "24x7, Toll-Free",
+    "categories": ["emergency", "home_safety", "work_wages", "online_trouble", "general"],
+    "ageGroups": ["under_18", "18_25", "26_45", "46_60", "60_plus"],
+    "pinnedOnLanding": true,
+    "coverageNote": "Universal fallback across all States & UTs in India."
+  },
+  {
+    "id": "women-181",
+    "number": "181",
+    "name": "Women Helpline (Mission Shakti / Sakhi One-Stop)",
+    "shortLabel": "Women Help",
+    "availability": "24x7, Toll-Free",
+    "categories": ["home_safety", "work_wages", "schemes_money", "general"],
+    "ageGroups": ["under_18", "18_25", "26_45", "46_60", "60_plus"],
+    "pinnedOnLanding": true,
+    "coverageNote": "Active across 35 States/UTs (all except West Bengal; use 112 in WB)."
+  },
+  {
+    "id": "ncw-14490",
+    "number": "14490",
+    "alternateNumber": "7827170170",
+    "name": "National Commission for Women (NCW) Helpline",
+    "shortLabel": "NCW Support",
+    "availability": "24x7, Toll-Free",
+    "categories": ["home_safety", "work_wages", "online_trouble"],
+    "ageGroups": ["18_25", "26_45", "46_60", "60_plus"],
+    "pinnedOnLanding": false,
+    "coverageNote": "For women 18+; offers counselling, digital complaint registration & referrals."
+  },
+  {
+    "id": "nalsa-15100",
+    "number": "15100",
+    "name": "NALSA Free Legal Aid Helpline",
+    "shortLabel": "Free Lawyer",
+    "availability": "IVRS 24x7; Live desk 10 AM–5 PM, Toll-Free",
+    "categories": ["home_safety", "work_wages", "schemes_money", "general"],
+    "ageGroups": ["under_18", "18_25", "26_45", "46_60", "60_plus"],
+    "pinnedOnLanding": false,
+    "coverageNote": "Connects women (eligible for free legal aid under Section 12, Legal Services Authorities Act) to SLSA/DLSA advocates."
+  },
+  {
+    "id": "cyber-1930",
+    "number": "1930",
+    "name": "National Cyber Crime Helpline",
+    "shortLabel": "Cyber Help",
+    "availability": "24x7, Toll-Free",
+    "categories": ["online_trouble"],
+    "ageGroups": ["under_18", "18_25", "26_45", "46_60", "60_plus"],
+    "pinnedOnLanding": false,
+    "coverageNote": "For online harassment, blackmail, stalking, or financial fraud (paired with cybercrime.gov.in)."
+  },
+  {
+    "id": "childline-1098",
+    "number": "1098",
+    "name": "Childline India (MWCD)",
+    "shortLabel": "Under-18 Help",
+    "availability": "24x7, Free",
+    "categories": ["emergency", "home_safety", "work_wages", "online_trouble", "general"],
+    "ageGroups": ["under_18"],
+    "pinnedOnLanding": false,
+    "coverageNote": "Dedicated emergency & protection helpline for girls under 18; integrated with 112."
+  },
+  {
+    "id": "elderline-14567",
+    "number": "14567",
+    "name": "Elderline (Senior Citizens Helpline)",
+    "shortLabel": "Senior Help",
+    "availability": "8 AM–8 PM (All 7 Days), Toll-Free",
+    "categories": ["home_safety", "schemes_money", "general"],
+    "ageGroups": ["60_plus"],
+    "pinnedOnLanding": false,
+    "coverageNote": "Legal guidance, pension/maintenance support & abuse intervention for women aged 60+."
+  },
+  {
+    "id": "police-women-1091",
+    "number": "1091",
+    "name": "Police Women's Helpline (Regional)",
+    "shortLabel": "Women Police",
+    "availability": "Regional availability",
+    "categories": ["emergency", "home_safety"],
+    "ageGroups": ["18_25", "26_45", "46_60", "60_plus"],
+    "pinnedOnLanding": false,
+    "coverageNote": "Active in select cities/states; fall back to 112 or 181 if unavailable locally."
+  }
+]

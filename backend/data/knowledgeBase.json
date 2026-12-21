@@ -1,0 +1,241 @@
+[
+  {
+    "id": "posh-ic-2013",
+    "actName": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (POSH Act)",
+    "section": "Sections 4, 9 & 11 — Internal Committee (IC)",
+    "docTemplate": "posh_ic_complaint",
+    "categories": ["work_wages"],
+    "areaTypes": ["urban", "town", "rural"],
+    "ageGroups": ["18_25", "26_45", "46_60", "60_plus"],
+    "workRoles": ["salaried", "student"],
+    "keywords": [
+      "posh", "workplace", "harassment", "boss", "manager", "colleague", "office",
+      "internal committee", "hr", "unwelcome", "touch", "sexual", "promotion",
+      "college", "campus", "professor", "internship", "दफ्तर", "ऑफिस", "छेड़छाड़"
+    ],
+    "summary": "Any workplace with 10 or more employees must have an Internal Committee (IC) headed by a senior woman. A written complaint can be filed within 3 months of the incident (extendable by another 3 months with valid reasons).",
+    "eligibility": "Applies to all salaried, contractual, intern, part-time, and visiting women in offices, institutions, and colleges with 10+ employees.",
+    "actionSteps": [
+      "Preserve evidence: emails, WhatsApp messages, call logs, dates, and witness names.",
+      "Submit a written complaint to the Internal Committee (IC) within 3 months of the latest incident.",
+      "Request interim relief (transfer of respondent or paid leave up to 3 months) during the inquiry.",
+      "Inquiry must finish within 90 days; if no IC exists, escalate to the District Local Committee or SHe-Box portal."
+    ]
+  },
+  {
+    "id": "posh-lcc-2013",
+    "actName": "POSH Act, 2013 — District Local Committee (LCC) for Unorganised & Domestic Workers",
+    "section": "Sections 6 & 9 — Local Committee",
+    "docTemplate": "posh_lcc_complaint",
+    "categories": ["work_wages"],
+    "areaTypes": ["rural", "town", "urban"],
+    "ageGroups": ["18_25", "26_45", "46_60", "60_plus"],
+    "workRoles": ["daily_wage", "self_employed", "homemaker"],
+    "keywords": [
+      "domestic worker", "maid", "house help", "farm", "labour", "mazdoor", "thekedar",
+      "contractor", "small shop", "factory", "harassment", "employer", "owner", "malik",
+      "कामवाली", "मजदूरी", "ठेकेदार", "मालिक", "खेत", "छेड़खानी"
+    ],
+    "summary": "Women working in homes, farms, small shops (<10 workers), or where the complaint is against the employer himself can file directly with the District Local Committee (LCC) appointed by the District Collector/Magistrate.",
+    "eligibility": "Covers all unorganised sector workers, domestic helpers, agricultural workers, and small-business staff across rural and urban India.",
+    "actionSteps": [
+      "Note down dates, places, and any witnesses (co-workers, neighbours, or ASHA/Anganwadi worker).",
+      "Approach the District Local Committee (LCC) at the District Collectorate or call 181 for Sakhi One-Stop Centre help.",
+      "A nodal officer at the block/tehsil/ward level can receive your complaint and forward it within 7 days.",
+      "Free legal drafting support is available via NALSA Helpline 15100."
+    ]
+  },
+  {
+    "id": "pwdva-2005",
+    "actName": "Protection of Women from Domestic Violence Act (PWDVA), 2005",
+    "section": "Sections 3, 12, 17, 18, 19 & 20",
+    "docTemplate": "dv_police_application",
+    "categories": ["home_safety"],
+    "areaTypes": ["rural", "town", "urban"],
+    "ageGroups": ["under_18", "18_25", "26_45", "46_60", "60_plus"],
+    "workRoles": ["homemaker", "salaried", "daily_wage", "self_employed", "student"],
+    "keywords": [
+      "domestic violence", "husband", "in-laws", "beating", "abuse", "marpeet", "pati",
+      "sasural", "kicked out", "house", "residence", "maintenance", "money", "verbal",
+      "emotional", "economic abuse", "threat", "घरेलू हिंसा", "मारपीट", "पति", "ससुराल", "घर से निकाल"
+    ],
+    "summary": "Protects women against physical, emotional, verbal, sexual, and economic abuse by a husband, partner, or family members. Guarantees the right to reside in the shared household (Section 17), Protection Orders (Section 18), and monetary relief (Section 20).",
+    "eligibility": "Any woman living or who has lived in a domestic relationship (wife, daughter, mother, sister, or live-in partner).",
+    "actionSteps": [
+      "If in immediate physical danger, call 112 (Emergency) or 181 (Women Helpline) right away.",
+      "Get a medical exam (MLC) at the nearest government hospital/PHC if injured, and keep copies.",
+      "File a Domestic Incident Report (DIR) through a Protection Officer, Sakhi One-Stop Centre, or local police station.",
+      "You cannot be legally thrown out of your shared home; request free legal aid via 15100."
+    ]
+  },
+  {
+    "id": "dowry-cruelty-bns",
+    "actName": "Dowry Prohibition Act, 1961 & Bharatiya Nyaya Sanhita (BNS), 2023",
+    "section": "Dowry Act Sections 3–4 & BNS Section 85 (Cruelty by Husband or Relatives)",
+    "docTemplate": "dv_police_application",
+    "categories": ["home_safety"],
+    "areaTypes": ["rural", "town", "urban"],
+    "ageGroups": ["18_25", "26_45", "46_60"],
+    "workRoles": ["homemaker", "salaried", "daily_wage", "self_employed", "student"],
+    "keywords": [
+      "dowry", "dahej", "stridhan", "jewellery", "cruelty", "498a", "bns 85",
+      "in-laws demand", "gold", "cash demand", "दहेज", "स्त्रीधन", "गहने", "प्रताड़ना"
+    ],
+    "summary": "Demanding dowry before, during, or after marriage is a criminal offence. Subjecting a married woman to physical or mental cruelty over dowry or property is punishable under BNS Section 85 (formerly IPC 498A). Stridhan legally belongs exclusively to the woman.",
+    "eligibility": "Any married woman facing dowry demands, cruelty, or unlawful retention of her Stridhan.",
+    "actionSteps": [
+      "List all Stridhan items, wedding bills, photos, and any recordings/messages of demands.",
+      "File a written complaint at the nearest Police Station or Mahila Thana (Zero FIR can be filed at any station).",
+      "Call 181 or NCW 14490 for counselling, shelter, and police coordination."
+    ]
+  },
+  {
+    "id": "maternity-benefit-2017",
+    "actName": "Maternity Benefit (Amendment) Act, 2017",
+    "section": "Sections 5, 11A & 12",
+    "docTemplate": "hr_maternity_escalation",
+    "categories": ["work_wages"],
+    "areaTypes": ["urban", "town", "rural"],
+    "ageGroups": ["18_25", "26_45"],
+    "workRoles": ["salaried"],
+    "keywords": [
+      "maternity", "pregnant", "pregnancy", "leave", "paid leave", "26 weeks", "fired",
+      "dismissed", "creche", "miscarriage", "adoption", "hr denied", "मातृत्व अवकाश", "गर्भवती"
+    ],
+    "summary": "Entitles eligible women employees to 26 weeks of fully paid maternity leave (for the first two children; 12 weeks thereafter), 6 weeks paid leave in case of miscarriage, and mandatory creche facilities in establishments with 50+ employees. Firing a woman during maternity leave is illegal under Section 12.",
+    "eligibility": "Women employed in establishments with 10+ employees who have worked at least 80 days in the 12 months preceding expected delivery.",
+    "actionSteps": [
+      "Submit written notice of maternity leave with medical certificate to HR and keep a copy.",
+      "If denied or threatened with termination, send a formal escalation citing Section 5 and Section 12.",
+      "If unresolved, file a complaint with the Labour Inspector / Labour Commissioner."
+    ]
+  },
+  {
+    "id": "pmmvy-scheme",
+    "actName": "Pradhan Mantri Matru Vandana Yojana (PMMVY) — Mission Shakti",
+    "section": "Central Maternal Cash Benefit Scheme",
+    "docTemplate": "welfare_scheme_checklist",
+    "categories": ["schemes_money"],
+    "areaTypes": ["rural", "town", "urban"],
+    "ageGroups": ["18_25", "26_45"],
+    "workRoles": ["homemaker", "daily_wage", "self_employed", "student"],
+    "keywords": [
+      "pmmvy", "pregnant", "delivery", "cash", "maternity money", "anganwadi", "asha",
+      "nutrition", "baby", "girl child", "scheme", "yojana", "गर्भवती", "आंगनवाड़ी", "पैसा", "योजना"
+    ],
+    "summary": "Provides direct bank transfer financial assistance (Rs. 5,000 for the first child in instalments, and Rs. 6,000 if the second child is a girl) to support nutrition and wage loss during pregnancy and childbirth.",
+    "eligibility": "Socially and economically disadvantaged pregnant/lactating women not receiving paid maternity leave from central/state government or PSUs.",
+    "actionSteps": [
+      "Contact your nearest Anganwadi Centre (AWC) or ASHA worker early in pregnancy.",
+      "Keep ready: Aadhaar card, Aadhaar-seeded bank/post office account, MCP card, and eligibility proof.",
+      "Register online via the PMMVY portal or directly with the Anganwadi worker—registration is free."
+    ]
+  },
+  {
+    "id": "wages-equal-pay",
+    "actName": "Code on Wages, 2019 (Equal Remuneration & Timely Payment) & Minimum Wages Protections",
+    "section": "Sections 3, 17 & 45 — Equal Pay & Unpaid Wages",
+    "docTemplate": "posh_lcc_complaint",
+    "categories": ["work_wages"],
+    "areaTypes": ["rural", "town", "urban"],
+    "ageGroups": ["18_25", "26_45", "46_60", "60_plus"],
+    "workRoles": ["daily_wage", "salaried", "self_employed"],
+    "keywords": [
+      "salary", "wages", "unpaid", "less pay", "equal pay", "minimum wage", "contractor",
+      "vetan", "majdoori", "paisa nahi diya", "payment pending", "वेतन", "तनख्वाह", "मजदूरी", "पैसा नहीं"
+    ],
+    "summary": "Prohibits gender-based pay discrimination for the same or similar work and mandates timely payment of minimum/agreed wages. Employers or contractors cannot withhold earned wages arbitrarily.",
+    "eligibility": "All employed women across formal offices, factories, construction, farms, and domestic/informal work.",
+    "actionSteps": [
+      "Document days worked, agreed wage rate, and any messages/attendance proof.",
+      "Send a clear written demand or escalate with witnesses/union/Gram Panchayat.",
+      "File a wage claim before the State Labour Commissioner / Samadhan portal or seek free help via 15100."
+    ]
+  },
+  {
+    "id": "cyber-harassment-it-act",
+    "actName": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita (BNS), 2023",
+    "section": "IT Act Sections 66E, 67, 67A & BNS Section 78 (Stalking)",
+    "docTemplate": "cyber_complaint_draft",
+    "categories": ["online_trouble"],
+    "areaTypes": ["urban", "town", "rural"],
+    "ageGroups": ["under_18", "18_25", "26_45", "46_60", "60_plus"],
+    "workRoles": ["student", "salaried", "homemaker", "self_employed", "daily_wage"],
+    "keywords": [
+      "cyber", "online", "instagram", "whatsapp", "blackmail", "morphed", "photo", "video",
+      "fake account", "stalking", "sextortion", "troll", "phone", "leak", "nude", "threat online",
+      "ब्लैकमेल", "फोटो", "ऑनलाइन", "धमकी", "फर्जी अकाउंट"
+    ],
+    "summary": "Capturing or sharing private images without consent (IT Act 66E), publishing obscene/morphed content (67/67A), and repeated online stalking/blackmail (BNS 78) are serious criminal offences. Anonymous reporting is supported on cybercrime.gov.in.",
+    "eligibility": "Any woman or girl facing online harassment, image misuse, fake profiles, stalking, or cyber fraud anywhere in India.",
+    "actionSteps": [
+      "Do NOT pay blackmail money and do NOT delete chats—take full screenshots showing URLs, usernames, dates, and phone numbers.",
+      "Call 1930 (Cyber Crime Helpline) immediately and file at cybercrime.gov.in (supports anonymous reporting).",
+      "Report the account on the platform and lock privacy settings; if under 18, also alert 1098."
+    ]
+  },
+  {
+    "id": "pocso-child-rights",
+    "actName": "Protection of Children from Sexual Offences (POCSO) Act, 2012 & Juvenile Justice Act",
+    "section": "Child-Friendly Reporting, Confidentiality & Free Support",
+    "docTemplate": "dv_police_application",
+    "categories": ["home_safety", "online_trouble", "work_wages"],
+    "areaTypes": ["rural", "town", "urban"],
+    "ageGroups": ["under_18"],
+    "workRoles": ["student", "homemaker", "daily_wage"],
+    "keywords": [
+      "minor", "under 18", "child", "school", "tuition", "teacher", "relative", "pocso",
+      "child marriage", "bal vivah", "force marriage", "scholarship", "बच्ची", "नाबालिग", "बाल विवाह", "स्कूल"
+    ],
+    "summary": "Strictly protects any girl under 18 from abuse, harassment, or exploitation—offline or online—with identity confidentiality, child-friendly police statements (by a female officer in plain clothes), and mandatory protection against child marriage.",
+    "eligibility": "All girls under 18 years of age across India.",
+    "actionSteps": [
+      "Call 1098 (Childline) or 112 immediately—available 24x7 and completely free.",
+      "Confide in a trusted teacher, school counsellor, ASHA worker, or adult relative.",
+      "Your identity is legally protected and cannot be disclosed publicly during reporting."
+    ]
+  },
+  {
+    "id": "senior-citizens-2007",
+    "actName": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+    "section": "Sections 4, 5 & 23 — Right to Maintenance & Property Protection",
+    "docTemplate": "dv_police_application",
+    "categories": ["home_safety", "schemes_money"],
+    "areaTypes": ["rural", "town", "urban"],
+    "ageGroups": ["60_plus"],
+    "workRoles": ["homemaker", "self_employed", "daily_wage", "salaried"],
+    "keywords": [
+      "senior", "elder", "old", "mother", "widow", "pension", "son", "property", "maintenance",
+      "kicked out", "neglect", "बुजुर्ग", "पेंशन", "विधवा", "बेटा", "संपत्ति"
+    ],
+    "summary": "Entitles senior women (60+) unable to maintain themselves to claim monthly maintenance from adult children/relatives via a Maintenance Tribunal. Under Section 23, property gifted on condition of care can be declared void if children neglect or abandon her.",
+    "eligibility": "Women aged 60 and above (plus widow/old-age pension schemes under NSAP/State portals).",
+    "actionSteps": [
+      "Call Elderline 14567 (8 AM–8 PM, toll-free) for guided legal and pension support.",
+      "Apply before the Sub-Divisional Magistrate (Maintenance Tribunal)—lawyers are not mandatory.",
+      "Check Indira Gandhi National Old Age / Widow Pension (NSAP) eligibility at your block office or CSC."
+    ]
+  },
+  {
+    "id": "nalsa-livelihood-schemes",
+    "actName": "Legal Services Authorities Act, 1987 (Section 12) & Women Livelihood Schemes (DAY-NRLM / Mudra)",
+    "section": "Free Legal Aid for All Women & SHG / Micro-Enterprise Credit",
+    "docTemplate": "welfare_scheme_checklist",
+    "categories": ["schemes_money", "general"],
+    "areaTypes": ["rural", "town", "urban"],
+    "ageGroups": ["18_25", "26_45", "46_60", "60_plus"],
+    "workRoles": ["homemaker", "self_employed", "daily_wage", "student", "salaried"],
+    "keywords": [
+      "free lawyer", "legal aid", "nalsa", "loan", "business", "shg", "self help group",
+      "lakhpati didi", "mudra", "scheme", "yojana", "ration", "widow pension", "bank",
+      "मुफ्त वकील", "कानूनी मदद", "लोन", "समूह", "योजना", "आत्मनिर्भर"
+    ],
+    "summary": "Under Section 12(c) of the Legal Services Authorities Act, EVERY woman in India is entitled to 100% free legal aid (advocate, court fees, drafting) regardless of income. For economic independence, rural women can join DAY-NRLM Self-Help Groups (Lakhpati Didi) and women entrepreneurs can apply for collateral-free PM Mudra loans.",
+    "eligibility": "Free legal aid: all women regardless of income. Livelihood schemes: women SHG members (DAY-NRLM) and small-business applicants (Mudra/Stand-Up India).",
+    "actionSteps": [
+      "Call 15100 (NALSA) or visit your District Legal Services Authority (DLSA) for a free lawyer.",
+      "For rural SHGs & savings/credit support, visit your village Gram Sangathan or Block Mission Management Unit.",
+      "Keep Aadhaar, bank passbook, and passport photos ready before applying at a bank or Common Service Centre (CSC)."
+    ]
+  }
+]
